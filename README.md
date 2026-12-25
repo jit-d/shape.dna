@@ -3,7 +3,7 @@ Stock Pattern Recognition Scanner
 
 Spot the pattern. Track the setup. Watch the breakout.
 
-SHAPE.DNA is a stock market pattern scanner designed to identify active bullish chart patterns and highlight potential breakout opportunities before they occur.
+SHAPE.DNA is a stock market pattern scanner designed to identify developing bullish chart patterns and highlight potential breakout opportunities.
 
 Overview
 
@@ -16,20 +16,37 @@ Each detected pattern is assigned a Confidence Score and Readiness Score to help
 Features
 Feature	Description
 Pattern Detection	Identifies developing bullish chart patterns
-Confidence Score	Measures the calculated pattern confidence
+Confidence Score	Measures pattern confidence
 Readiness Score	Indicates potential breakout readiness
 Breakout Level	Displays the potential breakout price
 Target & Stop Loss	Shows calculated reference price levels
 Volume Confirmation	Evaluates volume expansion
 Pattern Chart	Visualises detected patterns on price charts
-Smart Filtering	Filter patterns by confidence and readiness
-Sorting	Organise stocks by symbol or confidence
-Watchlist	View and compare detected setups
+Smart Filtering	Filters patterns by confidence and readiness
+Sorting	Organises stocks by symbol or confidence
+Watchlist	Displays and compares detected setups
 Patterns Detected
 Ascending Triangle: Rising support with relatively flat resistance.
 Symmetrical Triangle: Converging support and resistance.
 Rectangle: Consolidation near resistance.
 W Pattern: Potential double-bottom bullish reversal.
+How It Works
+
+SHAPE.DNA evaluates stock price structures to identify patterns that match predefined technical criteria.
+
+text
+       Stock Scanning
+             ↓
+      Pattern Detection
+             ↓
+      Pattern Validation
+             ↓
+     Confidence Scoring
+             ↓
+      Readiness Scoring
+             ↓
+     Breakout Monitoring
+
 How to Use
 Visit SHAPE.DNA.
 Browse the detected stock patterns in the watchlist.
@@ -38,11 +55,12 @@ Sort patterns based on your preference.
 Select a stock to view its price chart and pattern overlay.
 Review its breakout level, target and stop-loss reference.
 Understanding the Scores
-Confidence: Indicates how strongly the detected price structure matches the pattern criteria.
-Readiness: Indicates the calculated urgency of a potential breakout setup.
-Breakout Level: The price level being monitored for a potential breakout.
+Metric	Meaning
+Confidence	Indicates how strongly the price structure matches the detected pattern
+Readiness	Indicates the calculated readiness of a potential breakout setup
+Breakout Level	Price level monitored for a potential breakout
 
-Higher scores help prioritise setups, but do not guarantee a breakout or successful trade.
+Higher scores help prioritise setups but do not guarantee a breakout or successful trade.
 
 Disclaimer
 
